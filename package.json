@@ -1,7 +1,7 @@
 {
   "name": "nudge-mascot",
   "version": "1.0.0",
-  "description": "Nudge: a pixel mascot waves in Chrome when Claude Code has a question, needs permission, or is done.",
+  "description": "Chrome notifications for Claude Code: a pixel mascot waves on your tab when your agent asks a question, needs permission, or is done.",
   "scripts": {
     "start": "node relay/server.js",
     "test": "node relay/adapters/test.js && node scripts/install-test.js",
@@ -27,7 +27,17 @@
     "chrome-extension",
     "notifications",
     "hooks",
-    "agent"
+    "agent",
+    "claude-code-hooks",
+    "notification",
+    "permission-prompt",
+    "codex",
+    "gemini-cli",
+    "cursor",
+    "opencode",
+    "ai-agent",
+    "productivity",
+    "developer-tools"
   ],
   "bin": {
     "nudge-mascot": "bin/nudge.js"
